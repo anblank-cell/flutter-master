@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'package:master_flutter/pages/home_page.dart';
+import 'package:master_flutter/pages/login_page.dart';
 
 void main(){
   runApp(MyApp());
@@ -7,11 +9,36 @@ void main(){
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
+
   @override
   Widget build(BuildContext context) {
-
     return MaterialApp(
-      home: HomePage(),
+      
+      themeMode: ThemeMode.light, 
+
+      theme: ThemeData(
+        primarySwatch: Colors.deepPurple,
+        fontFamily: GoogleFonts.lato().fontFamily,
+        primaryTextTheme: GoogleFonts.latoTextTheme(),
+        appBarTheme: AppBarTheme( 
+          backgroundColor: Colors.blue,
+        ),
+      ),
+
+      darkTheme: ThemeData.dark().copyWith( 
+        colorScheme: ColorScheme.dark().copyWith(
+          primary: Colors.deepPurple,
+        ),
+        appBarTheme: AppBarTheme(
+          backgroundColor: Colors.deepPurple[800], 
+        ),
+      ),
+      // initialRoute: "/home",
+      routes: {
+        "/": (context) => LoginPage(),
+        "/home": (context) => HomePage(),
+        "/login": (context) => LoginPage(),
+      },
     );
   }
 }
