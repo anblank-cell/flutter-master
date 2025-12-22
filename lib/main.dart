@@ -2,12 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:master_flutter/pages/home_page.dart';
 import 'package:master_flutter/pages/login_page.dart';
+import 'package:master_flutter/utilities/routes.dart';
 
 void main(){
   runApp(MyApp());
 }
 
 class MyApp extends StatelessWidget {
+  
   const MyApp({super.key});
 
   @override
@@ -24,7 +26,6 @@ class MyApp extends StatelessWidget {
           backgroundColor: Colors.blue,
         ),
       ),
-
       darkTheme: ThemeData.dark().copyWith( 
         colorScheme: ColorScheme.dark().copyWith(
           primary: Colors.deepPurple,
@@ -36,8 +37,8 @@ class MyApp extends StatelessWidget {
       // initialRoute: "/home",
       routes: {
         "/": (context) => LoginPage(),
-        "/home": (context) => HomePage(),
-        "/login": (context) => LoginPage(),
+        AppRoutes.homeRoute: (context) => HomePage(),
+        AppRoutes.loginRoute: (context) => LoginPage(),
       },
     );
   }
