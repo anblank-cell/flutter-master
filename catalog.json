@@ -1,0 +1,85 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "iPhone 12",
+            "desc": "Latest Apple iPhone with A14 Bionic chip",
+            "price": 999,
+            "color": "Black",
+            "image": "https://example.com/images/iphone12.png"
+        },
+        {
+            "id": 2,
+            "name": "Samsung Galaxy S21",
+            "desc": "Flagship Samsung phone with excellent camera",
+            "price": 799,
+            "color": "Silver",
+            "image": "https://example.com/images/galaxys21.png"
+        },
+        {
+            "id": 3,
+            "name": "Google Pixel 5",
+            "desc": "Google's latest smartphone with pure Android experience",
+            "price": 699,
+            "color": "Green",
+            "image": "https://example.com/images/pixel5.png"
+        },
+        {
+            "id": 4,
+            "name": "OnePlus 9",
+            "desc": "High-performance phone with Hasselblad camera",
+            "price": 729,
+            "color": "Blue",
+            "image": "https://example.com/images/oneplus9.png"
+        },
+        {
+            "id": 5,
+            "name": "Sony Xperia 1 II",
+            "desc": "Sony's flagship with 4K display and professional camera features",
+            "price": 1199,
+            "color": "Purple",
+            "image": "https://example.com/images/xperia1ii.png"
+        },
+        {
+            "id": 6,
+            "name": "Huawei P40 Pro",
+            "desc": "Powerful phone with excellent photography capabilities",
+            "price": 899,
+            "color": "Silver",
+            "image": "https://example.com/images/p40pro.png"
+        },
+        {
+            "id": 7,
+            "name": "Xiaomi Mi 11",
+            "desc": "Affordable flagship with top-tier specs",
+            "price": 749,
+            "color": "White",
+            "image": "https://example.com/images/mi11.png"
+        },
+        {
+            "id": 8,
+            "name": "Oppo Find X3 Pro",
+            "desc": "Innovative design with powerful performance",
+            "price": 1099,
+            "color": "Black",
+            "image": "https://example.com/images/findx3pro.png"
+        },      
+        {
+            "id": 9,
+            "name": "Motorola Edge Plus",
+            "desc": "Motorola's flagship with edge display",
+            "price": 999,
+            "color": "Gray",
+            "image": "https://example.com/images/edgeplus.png"
+        },
+        {
+            "id": 10,
+            "name": "Nokia 8.3 5G",
+            "desc": "Nokia's 5G phone with clean Android experience",
+            "price": 699,
+            "color": "Blue",
+            "image": "https://example.com/images/nokia83.png"
+        }
+
+    ]
+}
