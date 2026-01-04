@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:master_flutter/widgets/drawer.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -16,7 +17,7 @@ class HomePage extends StatelessWidget {
           child: Text("Welc $name to $days days."),
         ),
         ),
-        drawer: Drawer(),
+        drawer: MyDrawer(),
       );
   }
 }

@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       
-      themeMode: ThemeMode.light, 
+      themeMode: ThemeMode.dark, 
 
       theme: ThemeData(
         primarySwatch: Colors.deepPurple,
@@ -34,7 +34,8 @@ class MyApp extends StatelessWidget {
           backgroundColor: Colors.deepPurple[800], 
         ),
       ),
-      // initialRoute: "/home",
+      debugShowCheckedModeBanner: false,
+      initialRoute: "/home",
       routes: {
         "/": (context) => LoginPage(),
         AppRoutes.homeRoute: (context) => HomePage(),
