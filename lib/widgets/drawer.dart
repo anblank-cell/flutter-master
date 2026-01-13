@@ -12,13 +12,19 @@ class MyDrawer extends StatelessWidget {
       child: Container(
         color: Colors.deepPurple,
         child: ListView(
-          // padding: EdgeInsets.zero,
+          padding: EdgeInsets.zero,
           children: [
             DrawerHeader(
               child: UserAccountsDrawerHeader(
+                decoration: BoxDecoration(
+                  color: Colors.deepPurple,
+                  ),
                 margin: EdgeInsets.zero,
-                accountName: Text("Anuranjan"),
-                accountEmail: Text("anuranjan.verma@crescaler.com"),
+                accountName: Text("Anuranjan",
+                  style: TextStyle(color: Colors.white)
+                  ),
+                accountEmail: Text("anuranjan.verma@crescaler.com",
+                  style: TextStyle(color: Colors.white),),
                 currentAccountPicture: CircleAvatar(
                   backgroundImage: NetworkImage(imageUrl),
                 ),
